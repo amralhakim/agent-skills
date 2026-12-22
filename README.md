@@ -4,8 +4,9 @@ Reusable `SKILL.md` playbooks for AI coding & creative agents (Antigravity, Clau
 
 All skills in this repository have been sanitized to remove local paths, personal IDs, and credentials.
 
-## Included Skills (13)
+## Included Skills (14)
 
+- `claude-5-6` — `claude-5-6/SKILL.md` (prompting, API migration & effort tuning for Claude Opus/Sonnet 5.6)
 - `shorts-algorithm` — `shorts-algorithm/SKILL.md`
 - `viral-story-architect` — `viral-story-architect/SKILL.md`
 - `3d-physics-loop` — `3d-physics-loop/SKILL.md`
